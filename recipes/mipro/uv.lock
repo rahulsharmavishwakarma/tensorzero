@@ -151,14 +151,69 @@ wheels = [
 
 [[package]]
 name = "clickhouse-connect"
+version = "0.4.8"
+source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "python_full_version < '3.10'",
+]
+dependencies = [
+    { name = "pytz", marker = "python_full_version < '3.10'" },
+    { name = "requests", marker = "python_full_version < '3.10'" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/95/78/c701e882baa09933ee8e78110b2b31f6ff938c07eed8a4b296956ff032b7/clickhouse-connect-0.4.8.tar.gz", hash = "sha256:ea981e072688fde6a39d00ae8d8f2a25254aab5fff71e5e47cf0dd1adfc890be", size = 90610, upload-time = "2023-01-02T17:40:14.678Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/89/38/476d4053865a642aca6d33fbc581c59470dbf72358a16e844f1072cc93e8/clickhouse_connect-0.4.8-cp310-cp310-macosx_10_9_x86_64.whl", hash = "sha256:016d9826ad64c3f0f4793538aaa40ba5bb371d60a44aa82abd27809d783d6fb2", size = 93311, upload-time = "2023-01-02T17:38:45.15Z" },
+    { url = "https://files.pythonhosted.org/packages/2e/6f/7139150a1b14a81763e4b0201a092f5a54fb8f9c6e9d25bcf0e81cda0a48/clickhouse_connect-0.4.8-cp310-cp310-macosx_11_0_arm64.whl", hash = "sha256:b090950d1173b6edce81d38e2da77f2014442ce58e3a3c2a6aaa86e6e91fa467", size = 92584, upload-time = "2023-01-02T17:38:46.772Z" },
+    { url = "https://files.pythonhosted.org/packages/88/77/4a3923cd29213acbf4c07ad52813debb0e3274d5a2ff6f7ad80df728d146/clickhouse_connect-0.4.8-cp310-cp310-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:845048b58f48230cb4bdd06c096b0a7e7b3a614e6f92f0415c86e60e09eed90c", size = 188888, upload-time = "2023-01-02T17:38:48.245Z" },
+    { url = "https://files.pythonhosted.org/packages/71/d6/1a695f428f38c9b45f4e53cbb7f43242ddd40e66d6c5485d190f909e868c/clickhouse_connect-0.4.8-cp310-cp310-manylinux_2_5_i686.manylinux1_i686.manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:bbc5f7429e9dc213d37156cf15a0ea695953cacea3c68612da6ff0ceb92207a8", size = 193769, upload-time = "2023-01-02T17:38:49.75Z" },
+    { url = "https://files.pythonhosted.org/packages/b5/4e/821dcbaadfc7a46244c6b1ed56b9297fda0f996e8a2fa9ce5be0a70d924e/clickhouse_connect-0.4.8-cp310-cp310-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:57d27967fef8d642329a044a5bff6bea329a7871fa62d4ef39794f3d9ed51737", size = 190761, upload-time = "2023-01-02T17:38:51.232Z" },
+    { url = "https://files.pythonhosted.org/packages/3d/0a/5c2460205096a4860c3f063772c4198a77056c954b5c25dc848acd3b5588/clickhouse_connect-0.4.8-cp310-cp310-musllinux_1_1_aarch64.whl", hash = "sha256:761a2ec83cc82474da17355f53a165ddedb7a756eed42486f99d06bfc7ba5447", size = 193969, upload-time = "2023-01-02T17:38:52.61Z" },
+    { url = "https://files.pythonhosted.org/packages/ce/ed/5fb9169cb6cb979d1eb1e33c4f665cf69610a58df13b825698916a696cc1/clickhouse_connect-0.4.8-cp310-cp310-musllinux_1_1_i686.whl", hash = "sha256:027438f0691cb29684c25d2c6f4702af5261057547f6d5bf1b7780ad7be6ce7a", size = 196825, upload-time = "2023-01-02T17:38:54.27Z" },
+    { url = "https://files.pythonhosted.org/packages/aa/10/a1a36c7ec53275b763330ae9e25ef135acc9dda4f19c19b91727d09c8c54/clickhouse_connect-0.4.8-cp310-cp310-musllinux_1_1_x86_64.whl", hash = "sha256:184108762d6453af1628019b076970f9cff54f0758b64796d9432cf62065cdc0", size = 194916, upload-time = "2023-01-02T17:38:55.827Z" },
+    { url = "https://files.pythonhosted.org/packages/bd/bc/337dc7fb6de9a22c8356684c9f66f35e1fa2a48a84c2d24132a52fd28dde/clickhouse_connect-0.4.8-cp310-cp310-win32.whl", hash = "sha256:b36c91925d8aad4fb9207c963f94b8f500425caf5f492656b45d30945fdd2f3d", size = 92436, upload-time = "2023-01-02T17:38:57.385Z" },
+    { url = "https://files.pythonhosted.org/packages/6a/80/0e497b8e5988441a3be62e0059e83e285ede32b1c75a33b2d5d94aa7ce50/clickhouse_connect-0.4.8-cp310-cp310-win_amd64.whl", hash = "sha256:337ec4c715e859580f04f5e9942eb0b0d1f74b8ab69e406dfc13a8ee8064856b", size = 94147, upload-time = "2023-01-02T17:38:58.584Z" },
+    { url = "https://files.pythonhosted.org/packages/ba/1e/c06b452591cd314bb7e6ec4cb0656fe1fbdd0afc5dc653ef481eb4e09332/clickhouse_connect-0.4.8-cp311-cp311-macosx_10_9_x86_64.whl", hash = "sha256:b3caee2414b6a5ea1dbd0d01a9b6afe6cf6cbb3c56b7915dc2638e519fc11c33", size = 92781, upload-time = "2023-01-02T17:38:59.912Z" },
+    { url = "https://files.pythonhosted.org/packages/dd/aa/4748002072c5be2fb4bdc73dc46f99c65ad93a31fe5172bc7f303599ca8a/clickhouse_connect-0.4.8-cp311-cp311-macosx_11_0_arm64.whl", hash = "sha256:8ada47370b8d7a885fc5c8f1a67a42ce1778e4105a351b29fe468a43bbdd2042", size = 91673, upload-time = "2023-01-02T17:39:01.142Z" },
+    { url = "https://files.pythonhosted.org/packages/31/66/1030c1b51f6a7fffe837493623a902facc4f0a431dad5a720eaebe2955a0/clickhouse_connect-0.4.8-cp311-cp311-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:18ed3f666eee34e36cd9e8541002b1a2d0a046e415248c9e9f6d7013d3d4839f", size = 184874, upload-time = "2023-01-02T17:39:02.976Z" },
+    { url = "https://files.pythonhosted.org/packages/dd/03/39f09f36ee6665a13153d3706fd08ca62a029dc74b2c66bc157d864865a1/clickhouse_connect-0.4.8-cp311-cp311-manylinux_2_5_i686.manylinux1_i686.manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:143b974b1313b3b59fd058c53d0c6c0f408c9cbd8ccf3272fbe284b7c70942b0", size = 182189, upload-time = "2023-01-02T17:39:04.878Z" },
+    { url = "https://files.pythonhosted.org/packages/30/71/08331f027b16db998f95adc092b29a1980f518ca9b72ef1cebffdfca9923/clickhouse_connect-0.4.8-cp311-cp311-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:71046f353a63495f34348435c98781cd3e6763158f255afa484f43260e9d0238", size = 185865, upload-time = "2023-01-02T17:39:06.333Z" },
+    { url = "https://files.pythonhosted.org/packages/d0/09/82d3625c0fe4938806562918cfcf8e7378e225b986e805aaa78839c5ce45/clickhouse_connect-0.4.8-cp311-cp311-musllinux_1_1_aarch64.whl", hash = "sha256:e04d27414471f09713fb33b0cf08068a13c7fcd1be97f320a46b5f6686397d67", size = 185377, upload-time = "2023-01-02T17:39:07.674Z" },
+    { url = "https://files.pythonhosted.org/packages/8a/a1/cb328359a53fec5ade3dbd408158b516fc69477dd51a69f0051ad5a7690f/clickhouse_connect-0.4.8-cp311-cp311-musllinux_1_1_i686.whl", hash = "sha256:5d7b8dbf3cea1b247447c3a6891e20d276d0ad55bfc9e78f3718e4a8c070ec96", size = 185788, upload-time = "2023-01-02T17:39:09.227Z" },
+    { url = "https://files.pythonhosted.org/packages/cf/17/1095335e2c2c611d5930204044e69f7d7e15313c755af803d990be3e994a/clickhouse_connect-0.4.8-cp311-cp311-musllinux_1_1_x86_64.whl", hash = "sha256:09a77acb00e599fa54220a63af9ae9477d37dc7761e42ecff7b4aab060cd6b37", size = 188710, upload-time = "2023-01-02T17:39:10.714Z" },
+    { url = "https://files.pythonhosted.org/packages/23/14/38bf0b8555d1bc37bbd6c9fa4072bfab2922d29d07640720be9e372e4e89/clickhouse_connect-0.4.8-cp311-cp311-win32.whl", hash = "sha256:b41caecfcd40225a0cff1f6ea75d0bda38e1c1ed2b39c3f289d4c7f8c212211c", size = 91838, upload-time = "2023-01-02T17:39:11.864Z" },
+    { url = "https://files.pythonhosted.org/packages/f5/a9/ac8c45858c5e18eab98c421dbc701ad1164576d81f3802ec69a792720501/clickhouse_connect-0.4.8-cp311-cp311-win_amd64.whl", hash = "sha256:422db6d7173194956123b5672e992133f6fac802d071fa273cc6fb433bb71f40", size = 93608, upload-time = "2023-01-02T17:39:13.317Z" },
+    { url = "https://files.pythonhosted.org/packages/71/61/6685d7269bfbd2039f3e18cf918864443b44818c9bb7ebcd645efd1ba29f/clickhouse_connect-0.4.8-cp39-cp39-macosx_10_9_x86_64.whl", hash = "sha256:6c7165b734d13d589825a6ac79eefb3e58af539aecb0b4ca1c60d5c361319d73", size = 93992, upload-time = "2023-01-02T17:39:40.732Z" },
+    { url = "https://files.pythonhosted.org/packages/cd/e9/13a0beb4f039d27772a130decddef2cb55ba1556cfbd6c319f5bbb231a67/clickhouse_connect-0.4.8-cp39-cp39-macosx_11_0_arm64.whl", hash = "sha256:534930111fa005957a488625301983efeab17d820b40c68797067990f26e9652", size = 93180, upload-time = "2023-01-02T17:39:41.958Z" },
+    { url = "https://files.pythonhosted.org/packages/41/2f/c2f8f3efe28f28431e46c7e6b84101c543fb1145e80d99551f8ee8f5a550/clickhouse_connect-0.4.8-cp39-cp39-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:c86a9330886ed0cff102e232a111f392aec9f18ffbdaae7868cf9fee84521ccf", size = 194105, upload-time = "2023-01-02T17:39:43.238Z" },
+    { url = "https://files.pythonhosted.org/packages/fe/5e/31c584fb196c6ae271ac22c412188ef6c2ad320e1f83acc0a7faee84a5f3/clickhouse_connect-0.4.8-cp39-cp39-manylinux_2_5_i686.manylinux1_i686.manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:3466b715ccdfad1cdbd42c2414f825d54b4bdce47de714314e0d16dfe6716248", size = 198209, upload-time = "2023-01-02T17:39:44.765Z" },
+    { url = "https://files.pythonhosted.org/packages/10/64/21de04668fcfb920db177dfad75d4a25c2dd7f6fcf59bdbafc29e4973880/clickhouse_connect-0.4.8-cp39-cp39-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:343ddc21408b9b187238c099c7bd0d4d35597e7745883a629d76218f4b714151", size = 195613, upload-time = "2023-01-02T17:39:46.064Z" },
+    { url = "https://files.pythonhosted.org/packages/56/64/47ad9943c92e4385d638cbbe0fe625ac97deca2e719d5c9dc1700495d8e4/clickhouse_connect-0.4.8-cp39-cp39-musllinux_1_1_aarch64.whl", hash = "sha256:e9de56526eb35c113f06812bc496253ef9412f9be3a8d1100d3fc0ca8e5847eb", size = 199635, upload-time = "2023-01-02T17:39:47.391Z" },
+    { url = "https://files.pythonhosted.org/packages/56/fa/4cbbd14f4a363738c39d6de2e2dd22a9a3444cf0b774c113568adc5738e1/clickhouse_connect-0.4.8-cp39-cp39-musllinux_1_1_i686.whl", hash = "sha256:c3b2477420b1e641bf0140501df4edc199ea3bd72e4d8a6daa39aab53be67e7d", size = 199959, upload-time = "2023-01-02T17:39:48.665Z" },
+    { url = "https://files.pythonhosted.org/packages/92/2c/b15f8c24c68fecdabff8b5b06d95347d5a20c8b2551a54a6127196def411/clickhouse_connect-0.4.8-cp39-cp39-musllinux_1_1_x86_64.whl", hash = "sha256:47c88f3aeb9649e0fd24bed3da9efa45d37cd87566df6f7138942f5e30ed69a0", size = 200240, upload-time = "2023-01-02T17:39:50.123Z" },
+    { url = "https://files.pythonhosted.org/packages/46/ac/d389e1395ba8d6a2d6afb349e32348d681dd04c1b024015465116345589e/clickhouse_connect-0.4.8-cp39-cp39-win32.whl", hash = "sha256:8fef5713d8f74ef51ad7717a7753fd2a5e939e88648e077ed5334abf6776ff63", size = 92847, upload-time = "2023-01-02T17:39:51.317Z" },
+    { url = "https://files.pythonhosted.org/packages/9f/4c/f00b8119a9e945df15d0c299c8d1fbce71461e07c3347a9edd32b169971b/clickhouse_connect-0.4.8-cp39-cp39-win_amd64.whl", hash = "sha256:f317265902d2645aa821b3ef7fde45cc531cb4ee9455c91bd74dbd455ce9ca42", size = 94726, upload-time = "2023-01-02T17:39:52.582Z" },
+    { url = "https://files.pythonhosted.org/packages/46/12/10cdf10eeac0e1e05c496d5de9af010fa55847e349f4fe1f0760e2133f70/clickhouse_connect-0.4.8-pp39-pypy39_pp73-macosx_10_9_x86_64.whl", hash = "sha256:cdc4d73a00d0a79a7b022e6974dd4c73d11cecd0d3cbed6971d61744ca848f7c", size = 89342, upload-time = "2023-01-02T17:40:08.254Z" },
+    { url = "https://files.pythonhosted.org/packages/6b/da/6c124261221fcb908781b39f37a2f2dcc3be3d377a18342e427df863e29b/clickhouse_connect-0.4.8-pp39-pypy39_pp73-manylinux_2_17_aarch64.manylinux2014_aarch64.whl", hash = "sha256:0b0c4ff2470a493d12f155a388afc19e30b6eba84fe23c2dead53096523486dd", size = 94123, upload-time = "2023-01-02T17:40:09.503Z" },
+    { url = "https://files.pythonhosted.org/packages/d7/ae/4fd1b6043f4b61db522f921a34217267a07d9d9f5cec2686288da316c239/clickhouse_connect-0.4.8-pp39-pypy39_pp73-manylinux_2_5_i686.manylinux1_i686.manylinux_2_17_i686.manylinux2014_i686.whl", hash = "sha256:e3e0d5cacf2cd740563b1d8f016a060ec7d0cfb29474c7eab573a548c5fe23ab", size = 95159, upload-time = "2023-01-02T17:40:10.819Z" },
+    { url = "https://files.pythonhosted.org/packages/28/dd/8ea293f6601714bbe7dfd84c1646008ca6fc5932b3b5c15f74ef32eb69a9/clickhouse_connect-0.4.8-pp39-pypy39_pp73-manylinux_2_5_x86_64.manylinux1_x86_64.manylinux_2_17_x86_64.manylinux2014_x86_64.whl", hash = "sha256:4ccaf3570ac1c7606ecb2fb692f64355daa4340fcd626f13decb595b2e4b58c7", size = 94380, upload-time = "2023-01-02T17:40:12.175Z" },
+    { url = "https://files.pythonhosted.org/packages/8e/ec/1c7e32d811d98cb735f21b27398eab1d67a6d56d656c3713418a09df6689/clickhouse_connect-0.4.8-pp39-pypy39_pp73-win_amd64.whl", hash = "sha256:1467f485dee4b65c49708c75ead71dcf277e9dbdeca88d58ef18adc1e15b17b9", size = 91816, upload-time = "2023-01-02T17:40:13.497Z" },
+]
+
+[[package]]
+name = "clickhouse-connect"
 version = "0.8.18"
 source = { registry = "https://pypi.org/simple" }
+resolution-markers = [
+    "python_full_version >= '3.12'",
+    "python_full_version == '3.11.*'",
+    "python_full_version == '3.10.*'",
+]
 dependencies = [
-    { name = "certifi" },
-    { name = "lz4" },
-    { name = "pytz" },
-    { name = "urllib3" },
-    { name = "zstandard" },
+    { name = "certifi", marker = "python_full_version >= '3.10'" },
+    { name = "lz4", marker = "python_full_version >= '3.10'" },
+    { name = "pytz", marker = "python_full_version >= '3.10'" },
+    { name = "urllib3", marker = "python_full_version >= '3.10'" },
+    { name = "zstandard", marker = "python_full_version >= '3.10'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/2a/3d/a06d938d1efb94fdf8a343bbe1dc4ad2458aef08b9c69e0080d695ab24c1/clickhouse_connect-0.8.18.tar.gz", hash = "sha256:206a33decf2d9ed689d3156ef906dc06f1db7eabfe512e3552e08e9e86b4c73a", size = 91383, upload-time = "2025-06-24T19:08:08.903Z" }
 wheels = [
@@ -2290,6 +2345,15 @@ wheels = [
 ]
 
 [[package]]
+name = "requests"
+version = "2.15.1"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/6d/ed/3adebdc29ca33f11bca00c38c72125cd4a51091e13685375ba4426fb59dc/requests-2.15.1.tar.gz", hash = "sha256:e5659b9315a0610505e050bb7190bf6fa2ccee1ac295f2b760ef9d8a03ebbb2e", size = 548172, upload-time = "2017-05-27T02:14:22.414Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/fa/a5/e04c4607dc96e3e6b22dfa13ba8776c64bb65cb97ab90f05a3ee14096a0a/requests-2.15.1-py2.py3-none-any.whl", hash = "sha256:ff753b2196cd18b1bbeddc9dcd5c864056599f7a7d9a4fb5677e723efa2b7fb9", size = 558730, upload-time = "2017-05-27T02:14:19.048Z" },
+]
+
+[[package]]
 name = "seaborn"
 version = "0.13.2"
 source = { registry = "https://pypi.org/simple" }
@@ -2443,7 +2507,8 @@ name = "tensorzero-recipes-mipro"
 version = "0.0.0"
 source = { virtual = "." }
 dependencies = [
-    { name = "clickhouse-connect" },
+    { name = "clickhouse-connect", version = "0.4.8", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.10'" },
+    { name = "clickhouse-connect", version = "0.8.18", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.10'" },
     { name = "exceptiongroup" },
     { name = "ipykernel" },
     { name = "minijinja" },
@@ -2594,11 +2659,11 @@ wheels = [
 
 [[package]]
 name = "urllib3"
-version = "2.6.3"
+version = "2.7.0"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/c7/24/5f1b3bdffd70275f6661c76461e25f024d5a38a46f04aaca912426a2b1d3/urllib3-2.6.3.tar.gz", hash = "sha256:1b62b6884944a57dbe321509ab94fd4d3b307075e0c2eae991ac71ee15ad38ed", size = 435556, upload-time = "2026-01-07T16:24:43.925Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/53/0c/06f8b233b8fd13b9e5ee11424ef85419ba0d8ba0b3138bf360be2ff56953/urllib3-2.7.0.tar.gz", hash = "sha256:231e0ec3b63ceb14667c67be60f2f2c40a518cb38b03af60abc813da26505f4c", size = 433602, upload-time = "2026-05-07T16:13:18.596Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/39/08/aaaad47bc4e9dc8c725e68f9d04865dbcb2052843ff09c97b08904852d84/urllib3-2.6.3-py3-none-any.whl", hash = "sha256:bf272323e553dfb2e87d9bfd225ca7b0f467b919d7bbd355436d3fd37cb0acd4", size = 131584, upload-time = "2026-01-07T16:24:42.685Z" },
+    { url = "https://files.pythonhosted.org/packages/7f/3e/5db95bcf282c52709639744ca2a8b149baccf648e39c8cc87553df9eae0c/urllib3-2.7.0-py3-none-any.whl", hash = "sha256:9fb4c81ebbb1ce9531cce37674bbc6f1360472bc18ca9a553ede278ef7276897", size = 131087, upload-time = "2026-05-07T16:13:17.151Z" },
 ]
 
 [[package]]
@@ -2659,7 +2724,7 @@ name = "zstandard"
 version = "0.23.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "cffi", marker = "platform_python_implementation == 'PyPy'" },
+    { name = "cffi", marker = "python_full_version >= '3.10' and platform_python_implementation == 'PyPy'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/ed/f6/2ac0287b442160a89d726b17a9184a4c615bb5237db763791a7fd16d9df1/zstandard-0.23.0.tar.gz", hash = "sha256:b2d8c62d08e7255f68f7a740bae85b3c9b8e5466baa9cbf7f57f1cde0ac6bc09", size = 681701, upload-time = "2024-07-15T00:18:06.141Z" }
 wheels = [
